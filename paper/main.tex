@@ -10,7 +10,7 @@
 \emergencystretch=1.5em
 \title{\vspace{-14mm}The slowly decaying quasinormal modes of near-extremal Reissner--Nordstr\"om--de Sitter black holes}
 \author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
-\date{Preprint, version 1.0, 26 December 2026}
+\date{Preprint, version 1.1, 30 December 2026}
 \begin{document}
 \maketitle
 
@@ -99,12 +99,16 @@ The difficulty in all regimes is uniformity as $\kappa_-\to0$: the event horizon
 
 \emph{The method.} To exclude modes by a quantity that is monotone along a path in the complex $z$-plane is the method of \cite{Ne} and \cite{Pe}. Perreault also divides the frequencies into those near the top of the barrier, above it and below it, and uses a sign argument inside the barrier, as we do. In these works a computer verifies the inequalities, for black holes with $\kappa_-$ bounded below. Rotating the coordinate into the complex plane is a standard tool for resonances, see \cite{SBZ} for black holes. What is added here is the uniform treatment of the limit $\kappa_-\to0$, by hand, for all holes at once, including the regimes III to V of low frequencies.
 
-\emph{Rough data.} Dafermos and Shlapentokh-Rothman \cite{DS} proved that for generic data in a slightly larger class, which are not smooth, the local energy blows up at the Cauchy horizon for all subextremal parameters. For the coupled Einstein--Maxwell--scalar field equations in spherical symmetry see Rossetti \cite{Ro}. Corollary~\ref{C2} is about smooth data and does not contradict these results. \emph{Other fields.} For gravitational and electromagnetic waves on Reissner--Nordstr\"om--de Sitter black holes Dias, Reall and Santos \cite{DRS} found numerically a stronger failure for smooth data. For rotating black holes without charge the conclusion of Dias, Eperon, Reall and Santos \cite{DERS} is the opposite one.
+\emph{Rough data.} Dafermos and Shlapentokh-Rothman \cite{DS} proved that for generic data in a slightly larger class, which are not smooth, the local energy blows up at the Cauchy horizon for all subextremal parameters. For the coupled Einstein--Maxwell--scalar field equations in spherical symmetry see Rossetti \cite{Ro}. Corollary~\ref{C2} is about smooth data and does not contradict these results. \emph{Other fields.} For gravitational and electromagnetic waves on Reissner--Nordstr\"om--de Sitter black holes Dias, Reall and Santos \cite{DRS} found numerically a stronger failure for smooth data. In a later paper \cite{GM} we treat these coupled waves as linear waves in the limit of this paper: for fixed $\Lambda M^2$ the quotient $\alpha/\kappa_-$ tends to a number larger than $2$, as predicted in \cite{DRS}. For rotating black holes without charge the conclusion of Dias, Eperon, Reall and Santos \cite{DERS} is the opposite one.
+
+\emph{The nonlinear equations.} In a preprint of 26 December 2026, the date of version 1.0 of this paper, D'Ambrosio \cite{DA} gives a proof for the full Einstein--Maxwell equations without symmetry: for every $\Lambda>0$ and every finite $k\ge2$ there is a nonempty open set of smooth initial data on $S^1\times S^2$ whose maximal developments extend to the future, with metric and field of class $C^k$ that solve the equations. This is a statement on strong cosmic censorship itself, which ours is not. The data are close to those of a black hole whose three horizons nearly coincide, so $\Lambda M^2$ is close to $2/9$. We consider scalar waves and another limit: $\Lambda M^2$ is any fixed number between $0$ and $2/9$, and the charge tends to its extremal value. Neither result contains the other, and nothing of \cite{DA} is used here.
+
+\emph{Quantum fields.} The regularity in Corollary~\ref{C2} is a statement about classical waves. For a quantised scalar field of positive mass on black holes close to extremality the renormalised stress tensor is singular at the Cauchy horizon, in every state that is Hadamard up to the event and the cosmological horizon; see \cite{CQ}.
 
 We searched INSPIRE, arXiv, zbMATH, DataCite and GitHub on 26 December 2026 and found no earlier proof of the conjecture. The search was limited. We make no claim of priority.
 
 \subsection{What is not shown}\label{sec:not}
-The results are about a \emph{linear, neutral scalar} field on a \emph{fixed} black hole without rotation. They do not say that strong cosmic censorship fails for the Einstein--Maxwell equations. Gravitational and electromagnetic waves, rotating black holes and charged matter are not treated here. For data that are not smooth the conclusion of Corollary~\ref{C2} is false in general \cite{DS}. We say nothing about the bifurcation sphere or about uniqueness of extensions.
+The results are about a \emph{linear, neutral scalar} field on a \emph{fixed} black hole without rotation. They do not say that strong cosmic censorship fails for the Einstein--Maxwell equations. Gravitational and electromagnetic waves, rotating black holes and charged matter are not treated here. For the nonlinear equations see \cite{DA}, for gravitational and electromagnetic waves \cite{GM}. For data that are not smooth the conclusion of Corollary~\ref{C2} is false in general \cite{DS}. We say nothing about the bifurcation sphere or about uniqueness of extensions.
 
 The numbers $N$ and $\delta$ in Theorem~\ref{T1} and $Q_1$ in the corollaries are not explicit, because the proof argues by contradiction with sequences. The number $Q_1$ cannot be chosen uniformly as $\Lambda M^2\to0$: for small $\Lambda M^2$ and fixed $|Q|/M$ below the extremal value there is a mode near $-i\sqrt{\Lambda/3}$ \cite{HX,QK}, so $\alpha>\kappa_-/2$ needs $\kappa_-<2\sqrt{\Lambda/3}\,(1+o(1))$. We do not study the limit $\Lambda M^2\to2/9$, where all three horizons meet; for this limit see \cite{Co}.
 
@@ -535,16 +539,22 @@ $0.38$&$0.46807$&$0.005$&$1.002860$&$0.572$&$0.541$&$0.92706$&$0.92272$\\
 \caption{The lowest mode $\omega=-i\gamma$, $\Lambda=3$, $\mu=0$, $\ell=0$, compared with \eqref{first}. The column ``formula'' is $(r_c^2-r_+^2)/((r_c^2+r_+^2)r_+)$. For $d\to0$ the three values of $r_+$ belong to $\Lambda M^2=0.029$, $0.144$, $0.219$.}\label{tab}
 \end{table}
 
+\section*{Versions}
+Version 1.0: 26 December 2026. Version 1.1, of 30 December 2026, adds in Section~\ref{sec:known} the preprint of D'Ambrosio \cite{DA} and our later papers \cite{GM,CQ}, and one sentence in Section~\ref{sec:not}. The theorems, the proofs, the numbers and the programs are unchanged.
+
 \section*{Statement on the use of artificial intelligence, and status}
 AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
 
 \begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
 \bibitem{QK} A.~Canli, Charge against rotation: quasinormal modes at the Cauchy horizon of Kerr--Newman--de Sitter black holes, preprint, version 1.0, 26 December 2026, \url{https://github.com/arhancanli/quantavane-kerr-newman-de-sitter-censorship}.
+\bibitem{GM} A.~Canli, Slowly decaying gravitational and electromagnetic modes of near-extremal Reissner--Nordstr\"om--de Sitter black holes, preprint, version 1.0, 30 December 2026, \url{https://github.com/arhancanli/quantavane-near-extremal-gravitational-modes}.
+\bibitem{CQ} A.~Canli, Inner horizons of nearly extremal Reissner--Nordstr\"om--de Sitter black holes: classically regular, quantum mechanically singular, preprint, version 1.0, 30 December 2026, \url{https://github.com/arhancanli/quantavane-inner-horizon-classical-quantum}.
 \bibitem{CCDHJ} V.~Cardoso, J.~L.~Costa, K.~Destounis, P.~Hintz, A.~Jansen, Quasinormal modes and strong cosmic censorship, Phys.\ Rev.\ Lett.\ 120 (2018) 031103, arXiv:1711.10502.
 \bibitem{CCDHJ2} V.~Cardoso, J.~L.~Costa, K.~Destounis, P.~Hintz, A.~Jansen, Strong cosmic censorship in charged black-hole spacetimes: still subtle, Phys.\ Rev.\ D 98 (2018) 104007, arXiv:1808.03631.
 \bibitem{Chr} D.~Christodoulou, The formation of black holes in general relativity, European Mathematical Society, Z\"urich, 2009, arXiv:0805.3880.
 \bibitem{Co} D.~Coates, Waves at the triple horizon: scalar resonances in ultracold Kerr--Newman--de Sitter, Zenodo, 29 September 2026, doi:10.5281/zenodo.23043428.
 \bibitem{DS} M.~Dafermos, Y.~Shlapentokh-Rothman, Rough initial data and the strength of the blue-shift instability on cosmological black holes with $\Lambda>0$, Class.\ Quantum Grav.\ 35 (2018) 195010, arXiv:1805.08764.
+\bibitem{DA} I.~D'Ambrosio, Strong cosmic censorship fails for smooth Einstein--Maxwell data with a positive cosmological constant, preprint, version 1, Zenodo, 26 December 2026, doi:10.5281/zenodo.25663791.
 \bibitem{DDG} A.~Davey, O.~J.~C.~Dias, D.~Sola~Gil, Strong cosmic censorship in Kerr--Newman--de Sitter, JHEP 07 (2024) 113, arXiv:2404.03724.
 \bibitem{DERS} O.~J.~C.~Dias, F.~C.~Eperon, H.~S.~Reall, J.~E.~Santos, Strong cosmic censorship in de Sitter space, Phys.\ Rev.\ D 97 (2018) 104060, arXiv:1801.09694.
 \bibitem{DRS} O.~J.~C.~Dias, H.~S.~Reall, J.~E.~Santos, Strong cosmic censorship: taking the rough with the smooth, JHEP 10 (2018) 001, arXiv:1808.02895.
